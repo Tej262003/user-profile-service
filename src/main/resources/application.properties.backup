@@ -1,0 +1,25 @@
+# Application Name
+spring.application.name=user-profile-service
+
+# MongoDB Atlas Cluster Connection
+spring.data.mongodb.uri=mongodb+srv://shankarteju2003_db_user:xTu0RY9Gcxu2uTB1@productioncluster.tm0mh8q.mongodb.net/user_profile?retryWrites=true&w=majority&connectTimeoutMS=60000&socketTimeoutMS=60000
+
+
+# Server Configuration
+server.port=8080
+
+# Swagger/OpenAPI Configuration
+springdoc.api-docs.path=/api-docs
+springdoc.swagger-ui.path=/swagger-ui.html
+springdoc.swagger-ui.enabled=true
+springdoc.swagger-ui.try-it-out-enabled=true
+springdoc.api-docs.enabled=true
+springdoc.packages-to-scan=com.userprofile.controller
+
+# Logging
+logging.level.org.springframework.data.mongodb.core.MongoTemplate=DEBUG
+logging.level.com.userprofile=DEBUG
+logging.level.org.mongodb.driver=DEBUG
+
+# Actuator
+management.endpoints.web.exposure.include=health,info
