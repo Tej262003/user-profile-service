@@ -13,4 +13,5 @@ public interface UserProfileRepository extends MongoRepository<UserProfile, Stri
     Optional<UserProfile> findByUserId(String userId);
     boolean existsByUsername(String username);
     boolean existsByEmail(String email);
+    boolean existsByMobileNumber(String mobileNumber);
 }

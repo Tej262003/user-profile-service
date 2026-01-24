@@ -3,7 +3,6 @@ package com.userprofile.service;
 import com.userprofile.commons.IRandomValues;
 import com.userprofile.model.UserProfile;
 import com.userprofile.repository.UserProfileRepository;
-import com.userprofile.commons.RandomValues;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
